@@ -8,21 +8,20 @@ int main(void)
 {
 	setlocale(LC_CTYPE, "RUS");
 
-	long float x;
-	float y;
+	float x,y;
 	double F;
 
-	puts("Введите число x");
+	puts("Р’РІРµРґРёС‚Рµ С‡РёСЃР»Рѕ x");
 
-	scanf("%lf", &x);
+	scanf("%f", &x);
 
-	puts("Введите число y");
+	puts("Р’РІРµРґРёС‚Рµ С‡РёСЃР»Рѕ y");
 
 	scanf("%f", &y);
 
 	F = ((1 + pow(sin(x + y), 2)) / (2 + fabs(x - 2 * x / (1 + pow(x, 2) * pow(y, 2))))) + x;
 
-	printf("Получилось число %lf", F);
+	printf("РџРѕР»СѓС‡РёР»РѕСЃСЊ С‡РёСЃР»Рѕ %lf", F);
 
 	return 0;
 
